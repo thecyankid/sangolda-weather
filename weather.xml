@@ -108,7 +108,7 @@ p {
 <h1>SANGOLDA WEATHER</h1>
 
 <div class="date">
-<b>Sunday, 13 December 2026</b>
+<b>Monday, 14 December 2026</b>
 </div>
 
 
@@ -117,17 +117,17 @@ p {
 <div class="current">
 
 <p>
-<b>30.1°C</b>
+<b>22.3°C</b>
 &nbsp;&nbsp;|&nbsp;&nbsp;
-Feels 31.7°C
+Feels 25.7°C
 </p>
 
 <p>
-Clear
+Overcast
 &nbsp;&nbsp;|&nbsp;&nbsp;
-Humidity 43%
+Humidity 87%
 &nbsp;&nbsp;|&nbsp;&nbsp;
-Wind 4.9 km/h
+Wind 2.7 km/h
 </p>
 
 </div>
@@ -139,9 +139,9 @@ Wind 4.9 km/h
 
 <p>
 <b>
-High 31.2°C
+High 30.3°C
 &nbsp;&nbsp;&nbsp;
-Low 20.9°C
+Low 20.3°C
 </b>
 </p>
 
@@ -166,23 +166,11 @@ Rain probability:
 
 <tr>
 
-<td><b>Mon</b></td>
-
-<td>29.9°</td>
-
-<td>20.4°</td>
-
-<td>0%</td>
-
-</tr>
-
-<tr>
-
 <td><b>Tue</b></td>
 
-<td>30.7°</td>
+<td>31.1°</td>
 
-<td>19.1°</td>
+<td>19.3°</td>
 
 <td>0%</td>
 
@@ -192,9 +180,9 @@ Rain probability:
 
 <td><b>Wed</b></td>
 
-<td>30.2°</td>
+<td>30.9°</td>
 
-<td>20.6°</td>
+<td>21.5°</td>
 
 <td>0%</td>
 
@@ -204,9 +192,9 @@ Rain probability:
 
 <td><b>Thu</b></td>
 
-<td>31.3°</td>
+<td>32.1°</td>
 
-<td>21.6°</td>
+<td>21.9°</td>
 
 <td>0%</td>
 
@@ -216,9 +204,21 @@ Rain probability:
 
 <td><b>Fri</b></td>
 
-<td>31.1°</td>
+<td>31.8°</td>
 
-<td>20.6°</td>
+<td>21.4°</td>
+
+<td>0%</td>
+
+</tr>
+
+<tr>
+
+<td><b>Sat</b></td>
+
+<td>33.3°</td>
+
+<td>22.1°</td>
 
 <td>0%</td>
 
@@ -230,7 +230,7 @@ Rain probability:
 
 <div class="footer">
 
-Updated 13 Dec 2026, 04:46 AM
+Updated 13 Dec 2026, 08:11 PM
 
 <br>
 
@@ -248,7 +248,7 @@ Weather: Open-Meteo
 
 </content:encoded>
 
-<pubDate>Sun, 13 Dec 2026 04:46:37 GMT</pubDate>
+<pubDate>Sun, 13 Dec 2026 20:11:57 GMT</pubDate>
 
 <guid isPermaLink="false">Sangolda-Weather</guid>
 
