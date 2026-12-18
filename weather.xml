@@ -117,17 +117,17 @@ p {
 <div class="current">
 
 <p>
-<b>24.3°C</b>
+<b>23.1°C</b>
 &nbsp;&nbsp;|&nbsp;&nbsp;
-Feels 26.9°C
+Feels 26.1°C
 </p>
 
 <p>
-Mainly clear
+Overcast
 &nbsp;&nbsp;|&nbsp;&nbsp;
-Humidity 72%
+Humidity 79%
 &nbsp;&nbsp;|&nbsp;&nbsp;
-Wind 5.5 km/h
+Wind 4.3 km/h
 </p>
 
 </div>
@@ -216,9 +216,9 @@ Rain probability:
 
 <td><b>Thu</b></td>
 
-<td>31.8°</td>
+<td>31.7°</td>
 
-<td>22.2°</td>
+<td>21.7°</td>
 
 <td>18%</td>
 
@@ -230,7 +230,7 @@ Rain probability:
 
 <div class="footer">
 
-Updated 18 Dec 2026, 07:09 PM
+Updated 18 Dec 2026, 10:58 PM
 
 <br>
 
@@ -248,7 +248,7 @@ Weather: Open-Meteo
 
 </content:encoded>
 
-<pubDate>Fri, 18 Dec 2026 19:09:20 GMT</pubDate>
+<pubDate>Fri, 18 Dec 2026 22:58:10 GMT</pubDate>
 
 <guid isPermaLink="false">Sangolda-Weather</guid>
 
