@@ -108,7 +108,7 @@ p {
 <h1>SANGOLDA WEATHER</h1>
 
 <div class="date">
-<b>Saturday, 26 December 2026</b>
+<b>Sunday, 27 December 2026</b>
 </div>
 
 
@@ -117,9 +117,9 @@ p {
 <div class="current">
 
 <p>
-<b>27.1°C</b>
+<b>25.0°C</b>
 &nbsp;&nbsp;|&nbsp;&nbsp;
-Feels 29.9°C
+Feels 27.0°C
 </p>
 
 <p>
@@ -127,7 +127,7 @@ Overcast
 &nbsp;&nbsp;|&nbsp;&nbsp;
 Humidity 71%
 &nbsp;&nbsp;|&nbsp;&nbsp;
-Wind 12.9 km/h
+Wind 11.2 km/h
 </p>
 
 </div>
@@ -139,15 +139,15 @@ Wind 12.9 km/h
 
 <p>
 <b>
-High 30.1°C
+High 32.5°C
 &nbsp;&nbsp;&nbsp;
-Low 22.7°C
+Low 22.9°C
 </b>
 </p>
 
 <p>
 Rain probability:
-<b>2%</b>
+<b>0%</b>
 </p>
 
 </div>
@@ -162,18 +162,6 @@ Rain probability:
 <th>HIGH</th>
 <th>LOW</th>
 <th>RAIN</th>
-</tr>
-
-<tr>
-
-<td><b>Sun</b></td>
-
-<td>32.5°</td>
-
-<td>22.9°</td>
-
-<td>0%</td>
-
 </tr>
 
 <tr>
@@ -224,13 +212,25 @@ Rain probability:
 
 </tr>
 
+<tr>
+
+<td><b>Fri</b></td>
+
+<td>32.7°</td>
+
+<td>23.2°</td>
+
+<td>0%</td>
+
+</tr>
+
 
 </table>
 
 
 <div class="footer">
 
-Updated 26 Dec 2026, 03:03 PM
+Updated 26 Dec 2026, 07:32 PM
 
 <br>
 
@@ -248,7 +248,7 @@ Weather: Open-Meteo
 
 </content:encoded>
 
-<pubDate>Sat, 26 Dec 2026 15:03:10 GMT</pubDate>
+<pubDate>Sat, 26 Dec 2026 19:32:36 GMT</pubDate>
 
 <guid isPermaLink="false">Sangolda-Weather</guid>
 
