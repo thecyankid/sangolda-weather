@@ -108,7 +108,7 @@ p {
 <h1>SANGOLDA WEATHER</h1>
 
 <div class="date">
-<b>Friday, 01 January 2027</b>
+<b>Saturday, 02 January 2027</b>
 </div>
 
 
@@ -117,17 +117,17 @@ p {
 <div class="current">
 
 <p>
-<b>29.1°C</b>
+<b>24.4°C</b>
 &nbsp;&nbsp;|&nbsp;&nbsp;
-Feels 32.0°C
+Feels 26.6°C
 </p>
 
 <p>
 Clear
 &nbsp;&nbsp;|&nbsp;&nbsp;
-Humidity 64%
+Humidity 73%
 &nbsp;&nbsp;|&nbsp;&nbsp;
-Wind 12.3 km/h
+Wind 8.5 km/h
 </p>
 
 </div>
@@ -139,9 +139,9 @@ Wind 12.3 km/h
 
 <p>
 <b>
-High 33.3°C
+High 34.3°C
 &nbsp;&nbsp;&nbsp;
-Low 23.5°C
+Low 23.4°C
 </b>
 </p>
 
@@ -166,23 +166,11 @@ Rain probability:
 
 <tr>
 
-<td><b>Sat</b></td>
-
-<td>34.1°</td>
-
-<td>23.6°</td>
-
-<td>0%</td>
-
-</tr>
-
-<tr>
-
 <td><b>Sun</b></td>
 
-<td>32.8°</td>
+<td>33.6°</td>
 
-<td>22.7°</td>
+<td>23.0°</td>
 
 <td>0%</td>
 
@@ -192,7 +180,7 @@ Rain probability:
 
 <td><b>Mon</b></td>
 
-<td>33.0°</td>
+<td>32.3°</td>
 
 <td>22.4°</td>
 
@@ -204,9 +192,9 @@ Rain probability:
 
 <td><b>Tue</b></td>
 
-<td>32.4°</td>
+<td>32.1°</td>
 
-<td>20.9°</td>
+<td>21.1°</td>
 
 <td>0%</td>
 
@@ -216,11 +204,23 @@ Rain probability:
 
 <td><b>Wed</b></td>
 
-<td>31.1°</td>
+<td>31.3°</td>
 
-<td>20.9°</td>
+<td>20.4°</td>
 
 <td>0%</td>
+
+</tr>
+
+<tr>
+
+<td><b>Thu</b></td>
+
+<td>30.2°</td>
+
+<td>20.4°</td>
+
+<td>8%</td>
 
 </tr>
 
@@ -230,7 +230,7 @@ Rain probability:
 
 <div class="footer">
 
-Updated 01 Jan 2027, 11:38 AM
+Updated 01 Jan 2027, 08:14 PM
 
 <br>
 
@@ -248,7 +248,7 @@ Weather: Open-Meteo
 
 </content:encoded>
 
-<pubDate>Fri, 01 Jan 2027 11:38:24 GMT</pubDate>
+<pubDate>Fri, 01 Jan 2027 20:14:30 GMT</pubDate>
 
 <guid isPermaLink="false">Sangolda-Weather</guid>
 
